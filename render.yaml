@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: protect-your-edits
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SECRET
+        generateValue: true
